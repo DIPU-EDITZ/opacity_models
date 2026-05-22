@@ -2,7 +2,8 @@
   {
     "id": "opacity_lite",
     "name": "Opacity Lite",
-    "description": "Fast, low RAM AI for basic chats.",
+    "short_description": "Lightweight and fast AI model for quick chats, summaries, grammar fixes, and immediate tasks. ",
+    "long_description": "Opacity Lite is a compact and efficient AI model designed for fast responses and smooth performance on low-end devices. It is ideal for simple conversations, note summaries, rewriting, grammar correction, and lightweight tasks while using less RAM, storage, and battery.",
     "model": "TinyLlama 1.1B Chat",
     "format": "gguf",
     "size": "638MB",
@@ -12,7 +13,8 @@
   {
     "id": "opacity_core",
     "name": "Opacity Core",
-    "description": "Balanced AI for daily use.",
+    "short_description": "Balanced, multilingual AI model for writing, study tools, explanations, translations, and smart conversations. ",
+    "long_description": "Opacity Core is a balanced multilingual AI model optimized for everyday productivity and learning. It delivers better understanding, cleaner writing, smarter explanations, translation support, note generation, and improved contextual conversations while still maintaining efficient performance on most devices.",
     "model": "Qwen 2.5-1.5B Instruct",
     "format": "gguf",
     "size": "1GB",
@@ -22,7 +24,8 @@
   {
     "id": "opacity_smart",
     "name": "Opacity Smart",
-    "description": "Multilingual strong reasoning.",
+    "short_description": "Advanced multilingual AI model with stronger reasoning, writing quality, and contextual understanding.",
+    "long_description": "Opacity Smart is a powerful multilingual AI model designed for advanced conversations, detailed explanations, content creation, coding assistance, study tools, and intelligent reasoning. It provides significantly improved context handling, writing quality, and response accuracy while delivering a more capable AI experience on supported devices.",
     "model": "Qwen2.5-3B-Instruct",
     "format": "gguf",
     "size": "2GB",
@@ -32,7 +35,8 @@
   {
     "id": "opacity_logic",
     "name": "Opacity Logic",
-    "description": "Best for coding & reasoning tasks.",
+    "short_description": "Reasoning-focused multilingual AI model optimized for logic, analysis, and step-by-step problem solving.",
+    "long_description": "Opacity Logic is a multilingual reasoning-focused AI model built for analytical thinking, structured explanations, deep understanding, and complex problem solving. It performs especially well in educational tasks, logical reasoning, mathematics, coding logic, and step-by-step breakdowns while maintaining relatively efficient performance for mobile devices.",
     "model": "DeepSeek R1 Distill Qwen-1.5B",
     "format": "gguf",
     "size": "1GB",
